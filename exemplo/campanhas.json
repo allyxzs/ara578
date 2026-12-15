@@ -1,0 +1,35 @@
+{
+  "anunciante": "Padaria Trigo Real (fictícia)",
+  "campanhas": [
+    {
+      "nome": "Panetone artesanal",
+      "canal": "busca",
+      "investimento": 1200,
+      "impressoes": 48000,
+      "cliques": 1920,
+      "conversoes": 240,
+      "receita": 8640,
+      "criativos": [
+        {
+          "nome": "Foto do panetone fatiado",
+          "status": "no_ar"
+        }
+      ]
+    },
+    {
+      "nome": "Encomendas de Natal",
+      "canal": "social",
+      "investimento": 900,
+      "impressoes": 75000,
+      "cliques": 1500,
+      "conversoes": 120,
+      "receita": 5400,
+      "criativos": [
+        {
+          "nome": "Carrossel de ceias",
+          "status": "no_ar"
+        }
+      ]
+    }
+  ]
+}
