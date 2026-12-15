@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes, demo, gráfico e CLI
+        run: |
+          chmod +x bin/ara578
+          ./bin/ara578 --version
+          node --test tests/*.test.ts
+          ./bin/ara578 demo
+          ./bin/ara578 grafico > /tmp/ara578-grafico.svg
+          diff assets/grafico.svg /tmp/ara578-grafico.svg
+          ./bin/ara578 analisar exemplo/campanhas.json
